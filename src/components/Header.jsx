@@ -7,7 +7,7 @@ const Header = () => {
             <div className='header-left'>
                 <img src="facebook images/header/communication.png" alt="communication" />
                     <div className="search">
-                        <img src="Facebook images/header/imgi_25_default.png" alt="imgi_25_default" />
+                        <img src="facebook images/header/imgi_25_default.png" alt="imgi_25_default" />
                             <input type="text" placeholder="Search Facebook" />
                             </div>
                     </div>

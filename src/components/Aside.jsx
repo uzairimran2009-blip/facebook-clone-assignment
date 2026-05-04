@@ -8,7 +8,7 @@ const Aside = () => {
         <div className="left-aside-top">
           <div className="left-aside-top-content">
             <img
-              src="Facebook images/left aside/5457b631-5dfc-4a6e-846e-d42ced01c0f6.png"
+              src="facebook images/left aside/5457b631-5dfc-4a6e-846e-d42ced01c0f6.png"
               alt="5457b631-5dfc-4a6e-846e-d42ced01c0f6"
             />
             <p>Uzair Imran</p>
@@ -75,7 +75,7 @@ const Aside = () => {
           <h5>Your shortcuts</h5>
           <div className="left-aside-top-content">
             <img
-              src="Facebook images/left aside/5457b631-5dfc-4a6e-846e-d42ced01c0f6.png"
+              src="facebook images/left aside/5457b631-5dfc-4a6e-846e-d42ced01c0f6.png"
               alt="5457b631-5dfc-4a6e-846e-d42ced01c0f6"
             />
             <p>Uzair Imran</p>
@@ -91,7 +91,7 @@ const Aside = () => {
             Advertising <span>.</span>
             Ad choices{" "}
             <img
-              src="Facebook images/left aside/imgi_39_default.png"
+              src="facebook images/left aside/imgi_39_default.png"
               alt="imgi_39_default"
             />
             <br />
